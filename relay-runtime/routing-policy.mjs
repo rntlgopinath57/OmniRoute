@@ -9,7 +9,6 @@ const LONG_NUMBER = /\b\d{10,16}\b/;
 
 function joinedHistory(history = []) {
   return history
-    .slice(-4)
     .map((item) => typeof item?.content === "string" ? item.content : "")
     .join(" ");
 }
